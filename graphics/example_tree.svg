@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" lang="en" width="850" height="830">
+  <rect x="0" y="0" width="850" height="830" fill="white"></rect>
+  <text x="375" y="25" style="font-family: 'Courier'; font-style: normal">class: Node</text>
+  <text x="380" y="60" style="font-family: 'Courier'; font-style: normal">feature: 0</text>
+  <line x1="430" y1="35" x2="430" y2="47" stroke="black"></line>
+  <text x="365" y="95" style="font-family: 'Courier'; font-style: normal">partition: 12</text>
+  <line x1="430" y1="70" x2="430" y2="82" stroke="black"></line>
+  <text x="350" y="130" style="font-family: 'Courier'; font-style: normal">loss: 0.99800086</text>
+  <line x1="430" y1="105" x2="430" y2="117" stroke="black"></line>
+  <text x="365" y="165" style="font-family: 'Courier'; font-style: normal">prediction: 0</text>
+  <line x1="430" y1="140" x2="430" y2="152" stroke="black"></line>
+  <text x="235" y="200" style="font-family: 'Courier'; font-style: normal">class: Node</text>
+  <line x1="430" y1="175" x2="290" y2="187" stroke="black"></line>
+  <text x="240" y="235" style="font-family: 'Courier'; font-style: normal">feature: 0</text>
+  <line x1="290" y1="210" x2="290" y2="222" stroke="black"></line>
+  <text x="230" y="270" style="font-family: 'Courier'; font-style: normal">partition: 8</text>
+  <line x1="290" y1="245" x2="290" y2="257" stroke="black"></line>
+  <text x="215" y="305" style="font-family: 'Courier'; font-style: normal">loss: 0.9182958</text>
+  <line x1="290" y1="280" x2="290" y2="292" stroke="black"></line>
+  <text x="225" y="340" style="font-family: 'Courier'; font-style: normal">prediction: 1</text>
+  <line x1="290" y1="315" x2="290" y2="327" stroke="black"></line>
+  <text x="165" y="375" style="font-family: 'Courier'; font-style: normal">class: Node</text>
+  <line x1="290" y1="350" x2="220" y2="362" stroke="black"></line>
+  <text x="170" y="410" style="font-family: 'Courier'; font-style: normal">feature: 0</text>
+  <line x1="220" y1="385" x2="220" y2="397" stroke="black"></line>
+  <text x="160" y="445" style="font-family: 'Courier'; font-style: normal">partition: 5</text>
+  <line x1="220" y1="420" x2="220" y2="432" stroke="black"></line>
+  <text x="185" y="480" style="font-family: 'Courier'; font-style: normal">loss: 1</text>
+  <line x1="220" y1="455" x2="220" y2="467" stroke="black"></line>
+  <text x="155" y="515" style="font-family: 'Courier'; font-style: normal">prediction: 0</text>
+  <line x1="220" y1="490" x2="220" y2="502" stroke="black"></line>
+  <text x="95" y="550" style="font-family: 'Courier'; font-style: normal">class: Node</text>
+  <line x1="220" y1="525" x2="150" y2="537" stroke="black"></line>
+  <text x="100" y="585" style="font-family: 'Courier'; font-style: normal">feature: 0</text>
+  <line x1="150" y1="560" x2="150" y2="572" stroke="black"></line>
+  <text x="90" y="620" style="font-family: 'Courier'; font-style: normal">partition: 0</text>
+  <line x1="150" y1="595" x2="150" y2="607" stroke="black"></line>
+  <text x="70" y="655" style="font-family: 'Courier'; font-style: normal">loss: 0.72192806</text>
+  <line x1="150" y1="630" x2="150" y2="642" stroke="black"></line>
+  <text x="85" y="690" style="font-family: 'Courier'; font-style: normal">prediction: 1</text>
+  <line x1="150" y1="665" x2="150" y2="677" stroke="black"></line>
+  <text x="25" y="725" style="font-family: 'Courier'; font-style: normal">class: Leaf</text>
+  <line x1="150" y1="700" x2="80" y2="712" stroke="black"></line>
+  <text x="40" y="760" style="font-family: 'Courier'; font-style: normal">loss: -0</text>
+  <line x1="80" y1="735" x2="80" y2="747" stroke="black"></line>
+  <text x="15" y="795" style="font-family: 'Courier'; font-style: normal">prediction: 0</text>
+  <line x1="80" y1="770" x2="80" y2="782" stroke="black"></line>
+  <text x="165" y="725" style="font-family: 'Courier'; font-style: normal">class: Leaf</text>
+  <line x1="150" y1="700" x2="220" y2="712" stroke="black"></line>
+  <text x="180" y="760" style="font-family: 'Courier'; font-style: normal">loss: -0</text>
+  <line x1="220" y1="735" x2="220" y2="747" stroke="black"></line>
+  <text x="155" y="795" style="font-family: 'Courier'; font-style: normal">prediction: 1</text>
+  <line x1="220" y1="770" x2="220" y2="782" stroke="black"></line>
+  <text x="305" y="550" style="font-family: 'Courier'; font-style: normal">class: Leaf</text>
+  <line x1="220" y1="525" x2="360" y2="537" stroke="black"></line>
+  <text x="320" y="585" style="font-family: 'Courier'; font-style: normal">loss: -0</text>
+  <line x1="360" y1="560" x2="360" y2="572" stroke="black"></line>
+  <text x="295" y="620" style="font-family: 'Courier'; font-style: normal">prediction: 0</text>
+  <line x1="360" y1="595" x2="360" y2="607" stroke="black"></line>
+  <text x="445" y="375" style="font-family: 'Courier'; font-style: normal">class: Leaf</text>
+  <line x1="290" y1="350" x2="500" y2="362" stroke="black"></line>
+  <text x="460" y="410" style="font-family: 'Courier'; font-style: normal">loss: -0</text>
+  <line x1="500" y1="385" x2="500" y2="397" stroke="black"></line>
+  <text x="435" y="445" style="font-family: 'Courier'; font-style: normal">prediction: 1</text>
+  <line x1="500" y1="420" x2="500" y2="432" stroke="black"></line>
+  <text x="655" y="200" style="font-family: 'Courier'; font-style: normal">class: Node</text>
+  <line x1="430" y1="175" x2="710" y2="187" stroke="black"></line>
+  <text x="660" y="235" style="font-family: 'Courier'; font-style: normal">feature: 0</text>
+  <line x1="710" y1="210" x2="710" y2="222" stroke="black"></line>
+  <text x="645" y="270" style="font-family: 'Courier'; font-style: normal">partition: 18</text>
+  <line x1="710" y1="245" x2="710" y2="257" stroke="black"></line>
+  <text x="635" y="305" style="font-family: 'Courier'; font-style: normal">loss: 0.5916728</text>
+  <line x1="710" y1="280" x2="710" y2="292" stroke="black"></line>
+  <text x="645" y="340" style="font-family: 'Courier'; font-style: normal">prediction: 0</text>
+  <line x1="710" y1="315" x2="710" y2="327" stroke="black"></line>
+  <text x="585" y="375" style="font-family: 'Courier'; font-style: normal">class: Leaf</text>
+  <line x1="710" y1="350" x2="640" y2="362" stroke="black"></line>
+  <text x="600" y="410" style="font-family: 'Courier'; font-style: normal">loss: -0</text>
+  <line x1="640" y1="385" x2="640" y2="397" stroke="black"></line>
+  <text x="575" y="445" style="font-family: 'Courier'; font-style: normal">prediction: 0</text>
+  <line x1="640" y1="420" x2="640" y2="432" stroke="black"></line>
+  <text x="725" y="375" style="font-family: 'Courier'; font-style: normal">class: Leaf</text>
+  <line x1="710" y1="350" x2="780" y2="362" stroke="black"></line>
+  <text x="740" y="410" style="font-family: 'Courier'; font-style: normal">loss: -0</text>
+  <line x1="780" y1="385" x2="780" y2="397" stroke="black"></line>
+  <text x="715" y="445" style="font-family: 'Courier'; font-style: normal">prediction: 1</text>
+  <line x1="780" y1="420" x2="780" y2="432" stroke="black"></line></svg>
